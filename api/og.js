@@ -1943,7 +1943,7 @@ const B64 =
 "VIgooooAKKKKACiiigAooooAKKKKACiiigD0P9n74Oan8f8A4w+GvhFpOs22kz+IJ5Ve+uI2kS3hhhknmcIvLuI4n2plQzbQWQEs" +
 "OZ8d+D9T+HvjjxD4B1qe2m1Dw1qt3o93LaszQvNbzNE7RllVihZCQSoOMZA6UUVmpP2jj0t/maOK9mpdb/5GFRRRWhmf/9k=" ;
 
-export default function handler(req, res) {
+module.exports = function handler(req, res) {
   const buf = Buffer.from(B64, "base64");
   res.setHeader("Content-Type", "image/jpeg");
   res.setHeader("Content-Length", buf.length);
